@@ -21,9 +21,9 @@ A minimal **Leave Management System** built with **Node.js (Express)** and **Mon
 
 ## ⚙️ Setup
 ```bash
-git clone <your-fork-url>
+
 cd leave-management-esm
-cp .env.example .env
+
 # edit .env with your Mongo connection string
 npm install
 npm run dev
@@ -152,6 +152,6 @@ flowchart LR
 5. Add Environment variables from `.env`
 
 ##  Submission
-Zip this folder with all source files, diagrams (README mermaid), and API examples.
+
 
 
